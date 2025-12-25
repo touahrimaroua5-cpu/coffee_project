@@ -1,0 +1,262 @@
+/* Background image */
+body {
+    margin: 0;
+    padding: 0;
+    background: url("Bckgrnd.png") no-repeat center center/cover;
+    height: 100vh;
+    font-family: Arial;
+}
+
+/* Navbar style */
+.navbar {
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: aliceblue;
+    position: fixed;
+    top: 0;
+    background-color: rgba(119, 89, 76, 0.463);
+}
+
+
+/* Navbar links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin-right: 60px;
+    margin-top: 10px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav-links li a:hover {
+    text-decoration: underline;
+}
+
+/* Hero section (text فوق الباكغراوند) */
+.hero {
+    text-align: left;
+    margin-top: 100px;
+    color: white;
+    margin-left: 20px;
+    height: 100vh;
+
+    
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 15px;
+    margin-top: 10px;
+}
+.BTN{
+    background-color: rgb(205, 155, 94);
+    border-radius: 20PX;
+    padding: 10PX 20PX;
+    margin-left: 80px;
+}
+
+
+
+
+.second-image {
+    width: 100%;
+    height: 100vh; /* قدّ الشاشة */
+    background: url("image.png") no-repeat center center/cover;
+     z-index: -5;
+}
+.second-text {
+    position: absolute;
+    top: 50%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+.second-text h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+.second-text p {
+    font-size: 22px;
+}
+.second-image {
+    height: 100vh;
+    background: url("image.png") no-repeat center center/cover;
+    position: relative;
+    z-index: -5;
+}
+.butn{
+    background-color: rgb(205, 155, 94);
+    border-radius: 20PX;
+    padding: 10PX 20PX;
+}
+
+
+
+.third-image {
+    height: 50vh;
+    background: url("third.png") no-repeat center center/cover;
+    position: relative;
+     z-index: -5;
+}
+.third-text {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: center;     /* باش يقربو من بعضيتهم */
+    gap: 100px;                   /* المسافة بين H2 و مجموعة P */
+    padding: 0 40px;
+    color: white;
+    align-items: center;
+    font-family: cursive;
+}
+.third-text h1{
+    font-size: 40px;
+    background-color: rgb(99, 98, 98);
+    padding: 30px 70px;
+    border-radius: 20px;
+}
+.third-text p{
+    font-size: 40px;
+}
+
+
+
+
+
+.fourth-image {
+    height: 100vh;
+    background: url("fourth.png") no-repeat center center/cover;
+    position: relative;
+    top: -30px;
+     z-index: -5;
+}
+.cards-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Card style */
+.card {
+    background-color: rgba(123, 84, 67, 0.85);
+    border-radius: 15px;
+    overflow: hidden;
+    width: 250px;
+    text-align: left;
+    transition: transform 0.3s;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Card image */
+.card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+/* Card content */
+.card-content {
+    padding: 15px;
+}
+
+.card-content h3 {
+    margin: 0 0 10px 0;
+}
+
+.card-content p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #fff;
+}
+
+.card-content .price {
+    font-weight: bold;
+    margin-top: 10px;
+}
+.titre1{
+    
+    font-family: 'Arial', sans-serif;  /* Police simple et lisible */
+    font-size: 48px;                    /* Taille du texte grande */
+    color: #a84c2d;                     /* Couleur brun/orangé similaire */
+    text-align: center;                  /* Centré horizontalement */
+}
+
+
+
+.testimonial-section {
+    /* *** PLACEHOLDER: BACKGROUND IMAGE GOES HERE *** */
+    /* Replace the URL below with the path to your wood/coffee background image */
+    background: url('Page5.jpg') no-repeat center center/cover;
+    
+    padding: 100px 40px;
+    position: relative;
+    color: #40291D; /* Dark text color for the title */
+    text-align: center;
+}
+
+.section-heading {
+    font-size: 2.2em;
+    font-weight: normal;
+    margin-bottom: 60px;
+    /* Adding text shadow to make the title pop like in the image */
+    text-shadow: 1px 1px 0 #fff, -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff;
+}
+
+.reviews-grid {
+    display: grid;
+    /* Arranges the cards in 3 columns */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+.review-card {
+    background-color: #8c6857; /* Brown color for the cards */
+    color: #fff;
+    padding: 30px 20px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.review-card h3 {
+    font-size: 1.5em;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.review-card .customer {
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #c9e6e4; /* Light contrasting color for the name */
+margin:0 ;
+}
+
+
+
+
+
+
